@@ -1,9 +1,18 @@
+management:
+  endpoints:
+    web:
+      base-path: /gateway/actuator
+      exposure:
+        include: ['prometheus']
+
 spring:
   application:
     name: gateway
 
   cloud:
     gateway:
+      metrics:
+          enabled: true
       server:
         webflux:
 
@@ -37,3 +46,5 @@ logging:
     root: info
     store: debug
     org.springframework.web: debug
+
+
