@@ -10,7 +10,7 @@ pipeline {
         
         // Referencing SERVICE inside NAME avoids duplicating the service name
 
-        SERVICE = 'gateway-service'
+        SERVICE = 'gateway'
         NAME = "marcelovta/${env.SERVICE}"
     }
     
